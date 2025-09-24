@@ -1,3 +1,5 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/b5208620-0289-45d0-8d9c-82c10da52e9b/deploy-status)](https://app.netlify.com/projects/koponetlifykopo/deploys)
+
 # Netlify Portfolio Starter
 
 간단한 정적 포트폴리오 템플릿입니다. GitHub에 푸시하고 Netlify에 연결하여 무료로 배포할 수 있습니다.
